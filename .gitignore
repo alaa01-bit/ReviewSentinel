@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Model artifacts
+models/*.joblib
+
+# Logs and transient reports
+data/production_logs.csv
+reports/drift_stats.json
+
+# Dataset (GitHub has a 100MB limit, this should be fine but good to note)
+# data/*.csv
